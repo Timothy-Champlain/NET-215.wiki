@@ -1,0 +1,1 @@
+While in CLI for a router, cd doesn't work because there are no directories. Exit will bring you up one configuration level and end takes you out of config mode
