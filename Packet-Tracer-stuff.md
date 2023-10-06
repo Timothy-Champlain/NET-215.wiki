@@ -1,1 +1,1 @@
-While in CLI for a router, cd doesn't work because there are no directories. Exit will bring you up one configuration level and end takes you out of config mode
+While in CLI for a router, cd doesn't work because there are no directories. Exit will bring you up one configuration level and end takes you out of config mode. Also, in CLI, copy run start will save the current configuration so if your router is turned off, it doesn't send your subnets to the shadow realm.
